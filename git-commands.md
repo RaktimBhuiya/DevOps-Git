@@ -6,8 +6,8 @@ Setup & Config
 ----------------
 
 - git --version
-- git config --global user.name "RaktimBhuiya"
-- git config --global user.email "raktimbhuiya.2000@gmail.com"
+- git config --global user.name "username"
+- git config --global user.email "email id"
 - git config --list [Display all configured git settings]
 
 
